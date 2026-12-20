@@ -14,8 +14,8 @@
 
 import Database from 'better-sqlite3';
 import { existsSync } from 'node:fs';
-import { Config } from '../Config.js';
-import { SqliteNativeBinding } from '../Datastore/SqliteNativeBinding.js';
+import { Config } from './Config.js';
+import { SqliteNativeBinding } from './Datastore/SqliteNativeBinding.js';
 
 // ── Open DB ──────────────────────────────────────────────────────────────────
 
